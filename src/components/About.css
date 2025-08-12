@@ -1,0 +1,565 @@
+.about-container {
+  font-family: Arial, sans-serif;
+  color: #333;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 60px; /* Adjust to avoid overlap with fixed header */
+}
+
+.about-content {
+  margin-top: 50px;
+}
+
+.About {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.about-content,
+.what-we-do {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.what-we-do {
+  margin-top: 60px;
+}
+
+.about-left img.aboutp1,
+.what-right img {
+  width: 100%;
+  max-width: 400px;
+}
+
+.aboutp1 {
+  border-radius: 10px;
+}
+
+.aboutp2 {
+  position: absolute;
+  top: 500px;
+  left: 380px;
+  border: 10px solid white;
+  border-radius: 20px;
+}
+
+.experience {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.experience p:first-child {
+  font-size: 24px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+.experience p:last-child {
+  font-size: 14px;
+}
+
+.about-right {
+  /* border: 2px solid black; */
+  width: 580px;
+  padding: 10px;
+}
+
+.about-right .ab {
+  color: #007bff;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.about-right .who {
+  color: #007bff;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.about-right p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.vision-mission {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+}
+
+.vision,
+.mission,
+.goal {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.cloud-icon {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.core-values h2,
+.testimonials h2,
+.call-to-action h2 {
+  color: #007bff;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.values-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.value-card {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  width: 30%;
+  margin-bottom: 20px;
+}
+
+.value-icon {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #e9ecef;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item p:first-child {
+  font-size: 30px;
+  font-weight: 600;
+  color: #28a745;
+  font-weight: bold;
+}
+
+.stat-item p:last-child {
+  font-size: 16px;
+}
+
+.testimonial-card {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.testimonial-card img {
+  width: 100px;
+  margin-right: 20px;
+}
+
+.testimonial-text h3 {
+  margin: 0;
+  color: #007bff;
+}
+
+.stars {
+  color: #ffd700;
+}
+
+.call-to-action {
+  text-align: center;
+  background: #007bff;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.call-to-action input {
+  padding: 10px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.call-to-action button {
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.aboutp1 {
+  margin-left: -10px;
+}
+
+.experience h1 {
+  font-size: 60px;
+  color: #28a745;
+  font-weight: 600;
+}
+
+.about-right .ab {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.about-right .who {
+  font-weight: 600;
+  font-size: 40px;
+}
+
+.what-left .what {
+  font-size: 40px;
+  color: #007bff;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.what-left {
+  /* border: #333 2px solid; */
+  width: 650px;
+  padding: 10px;
+}
+
+.what-right img {
+  /* border: 5px solid red; */
+  border-radius: 20px;
+  margin-right: 20px;
+  margin-top: 50px;
+}
+
+.vision-mission {
+  /* border: 2px solid black; */
+  gap: 10px;
+}
+
+.box {
+  height: 300px;
+  width: 500px;
+  padding: 30px;
+}
+
+.core-values h2 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.core-values {
+  margin-top: 100px;
+  /* border: 2px solid black; */
+}
+
+.value-card {
+  height: 300px;
+  padding: 50px;
+}
+
+.stats {
+  margin-top: 50px;
+}
+
+.review-textt p {
+  font-size: 0.9em;
+  color: #666;
+  width: 60%;
+  margin-left: 180px;
+  /* border: 2px solid; */
+}
+
+.reviewer-imgg {
+  position: absolute;
+  left: 200px;
+  top: 2440px;
+}
+
+.a11 {
+  top: 2499px;
+}
+
+.a22 {
+  top: 2500px;
+  left: 100px;
+}
+
+.a33 {
+  top: 2730px;
+  left: 100px;
+}
+
+.a44 {
+  top: 2700px;
+  left: 500px;
+}
+
+.review-textt p {
+  font-size: 19px;
+  font-style: italic;
+  font-weight: 100;
+}
+
+.review-textt {
+  /* border: 2px solid black; */
+  /* width: 500px; */
+  margin-left: 600px;
+  padding: 0;
+}
+
+.review-textt .priyaa {
+  margin-left: 30px;
+}
+
+.starss::before {
+  content: "★★★★";
+  padding-left: 180px;
+  color: #28a745;
+  margin-left: -150px;
+}
+
+.review-textt .wew {
+  margin-left: 30px;
+}
+
+.review-textt .markee {
+  margin-left: 30px;
+}
+
+.starss::after {
+  content: "★";
+  color: rgb(195, 193, 193);
+}
+
+.ann {
+  position: absolute;
+}
+
+.contact-formm {
+  /* border: 2px solid red; */
+  width: 590px;
+  display: flex;
+  margin-right: 50px;
+}
+
+.contact-formm input {
+  padding: 10px;
+  width: 100%;
+  margin-right: -50px;
+  border: none;
+  height: 60px;
+  border-radius: 30px 0px 0px 30px;
+  margin-left: 20px;
+}
+
+.contact-formm button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  margin-right: 15px;
+  cursor: pointer;
+  height: 60px;
+  width: 150px;
+  border-radius: 30px;
+}
+
+.contact-sectionn {
+  /* border: 2px solid red; */
+  padding: 40px;
+  display: flex;
+  height: 230px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #035562;
+  width: 1270px;
+  margin-left: -56px;
+  color: white;
+  margin-top: -40px;
+}
+
+.contact-leftt {
+  text-align: left;
+  width: 60%;
+}
+
+.contact-leftt {
+  /* border: 2px solid blue; */
+  height: 230px;
+  width: 406px;
+  margin-left: 85px;
+  /* display: flex;   */
+  text-align: left;
+  /* align-items: center; */
+  /* justify-content: center; */
+  background-color: white;
+  color: black;
+  padding: 80px 10px 30px 30px;
+}
+
+.contact-sectionn {
+  margin-top: 50px;
+}
+
+.testimonial-review{
+  margin-bottom: 15px;
+}
+
+/* Responsive Styles */
+
+@media (max-width: 1180px) {
+  .aboutp2 {
+    display: none;
+  }
+}
+
+@media (max-width: 990px) {
+  .about-container {
+    padding: 10px;
+  }
+
+  .About {
+    font-size: 40px;
+  }
+
+  .about-content,
+  .what-we-do {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-left,
+  .about-right,
+  .what-left,
+  .what-right {
+    width: 100%;
+  }
+
+  .aboutp2 {
+    position: relative;
+    top: 0;
+    left: 0;
+    margin: 20px auto;
+    width: 100px;
+  }
+
+  .what-right img {
+    margin-top: 20px;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .vision-mission {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    min-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .values-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .value-card {
+    min-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .stats {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat-item {
+    margin-bottom: 20px;
+  }
+
+  .testimonial-review {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .testimonial-review-imgs {
+    width: 50%;
+    margin-left: -100px;
+    margin-bottom: 50px;
+  }
+  
+  .a1{
+    margin-left: -100px;
+  }
+
+  .a4{
+    display: none;
+  }
+  
+  .review-text {
+    margin-top: 20px;
+    margin-left: -150px;
+  }
+
+  h2, .trusted {
+    font-size: 1.5em;
+  }
+
+  .priya {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 200px) {
+  .About{
+    margin-top: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .About {
+    font-size: 30px;
+  }
+
+  .about-right .who,
+  .what-left .what {
+    font-size: 30px;
+  }
+
+  .aboutp1,
+  .what-right img {
+    max-width: 100%;
+  }
+
+  .experience .i7 {
+    font-size: 40px;
+  }
+
+  .stat-item .i7 {
+    font-size: 24px;
+  }
+
+  .testimonial-review-imgs {
+    width: 70%;
+  }
+
+  .priya {
+    font-size: 1.2rem;
+  }
+
+  .we {
+    font-size: 0.8em;
+  }
+}

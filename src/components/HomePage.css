@@ -1,0 +1,530 @@
+* {
+  box-sizing: border-box;
+}
+
+.homepage {
+  font-family: Arial, sans-serif;
+  /* color: #333; */
+}
+
+.it-services {
+  background-color: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  /* border: 5px solid red; */
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  position: relative; /* Ensure proper positioning with the background image */
+}
+
+.it-services h2 {
+  color: #1a3c7a;
+  font-size: 2em;
+  margin-bottom: 20px;
+  position: relative; /* Ensure text is above the background image */
+  z-index: 2; /* Place text above the background image */
+}
+
+.homepage .services-grid {
+  display: flex; /* Changed from flex to grid */
+  gap: 20px; /* Maintain spacing between boxes */
+  margin-top: 20px;
+}
+
+.service-box {
+  background-color: white;
+  border: 1px solid #ddd;
+  /* padding: 20px; */
+  min-height: 500px;
+  width: 100%; /* Removed fixed width to adapt to grid */
+  height: 100%;
+  border-radius: 10px;
+  text-align: left;
+  z-index: 2;
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+
+.contact {
+  padding: 30px;
+}
+
+.service-box img {
+  width: 100%;
+  height: auto;
+}
+
+.service-box h3 {
+  color: #1a3c7a;
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.service-box p {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.who-we-are {
+  margin-top: 30px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+}
+
+.who-we-are h2 {
+  color: #1a3c7a;
+  font-size: 2em;
+  margin-bottom: 20px;
+  animation: appear1 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+
+
+
+.who-text p {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 10px;
+  animation: appear1 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+
+.who-text .about-btn {
+  color: #1a3c7a;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  width: 150px;
+  height: 45px;
+  animation: appear1 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+
+.who-content {
+  /* border: 2px solid red; */
+  width: 1190px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.who-text {
+  width: 45%;
+  padding: 20px;
+  margin-top: -20px;
+  /* border: 2px solid red; */
+}
+
+.who-content-img {
+  /* border: 2px solid blue; */
+  width: 450px;
+  height: 500px;
+  border-radius: 30px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.who-content-img .p3{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.about-btn {
+  background-color: #5ab74c;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.who-image img {
+  width: 35%;
+  height: auto;
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+
+.heading {
+  text-align: center;
+}
+
+.testimonials {
+  padding: 40px;
+  background-color: #f5f7fa;
+}
+
+.testimonials h2 {
+  color: #1a3c7a;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.testimonial-content {
+  background-color: hsl(217, 100%, 72%);
+  justify-content: space-between;
+  margin-bottom: 20px;
+  height: 100%;
+  width: 1180px;
+  display: flex;
+  align-items: center;
+  border-radius: 20px 20px 20px 20px;
+  position: relative;
+  z-index: 2;
+  border: 2px solid white;
+}
+
+.testimonial-text {
+  width: 60%;
+  display: flex;
+  /* border: 2px solid red; */
+  height: 250px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  color: white;
+  padding: 50px;
+  z-index: 2;
+}
+
+.trusted {
+  font-size: 1.8rem;
+  font-weight: 600;
+  /* border: 2px solid red; */
+  /* margin-left: -70px; */
+}
+
+.when {
+  font-weight: 600;
+  color: white;
+}
+
+.testimonial-text p {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.testimonial-image img {
+  width: 35%;
+  height: auto;
+}
+
+.testimonial-review-imgs {
+  display: flex;
+  position: relative;
+  width: 100%;
+  /* border: 2px solid red; */
+  margin-bottom: -60px;
+}
+
+.testimonial-review {
+  display: flex;
+  align-items: center;
+  position: relative;
+  /* border: 2px solid blue; */
+}
+
+.reviewer-img {
+  width: 300px;
+  position: absolute;
+  height: auto;
+  top: 3%;
+  left: 50%;
+  z-index: 2;
+}
+
+.review-text p {
+  font-size: 0.9em;
+  color: #666;
+  width: 60%;
+  margin-left: 180px;
+  /* border: 2px solid; */
+}
+
+.priya {
+  font-size: 30px;
+  font-weight: 600;
+  margin-left: 180px;
+}
+
+.review-text p {
+  font-size: 19px;
+  font-style: italic;
+  font-weight: 100;
+}
+
+.stars::before {
+  content: "★★★★";
+  padding-left: 180px;
+  color: #28a745;
+}
+
+.stars::after {
+  content: "★";
+  color: rgb(195, 193, 193);
+}
+
+.review-text .stars {
+  color: #ffd700;
+}
+
+.contact-right p {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.emp {
+  font-weight: 600;
+  padding: 10px;
+}
+
+.p2 {
+  position: absolute;
+  z-index: 1;
+  /* border: 5px solid; */
+  width: 100%;
+  height: 100%;
+  /* border: 10px solid blue; */
+}
+
+
+
+.p4 {
+  width: 100%;
+}
+
+.p5 {
+  /* width: 50%; */
+  height: 250px;
+  /* border: 2px solid; */
+  /* position: absolute; */
+  /* right: 0%; */
+  border-radius: 0 20px 20px 0;
+}
+
+.testimonial-text p {
+  color: white;
+}
+
+.p6 {
+  /* border: 5px solid red; */
+  z-index: -1;
+  bottom: 0%;
+  left: 0%;
+  position: absolute;
+}
+
+.reviewer-img {
+  position: absolute;
+  top: 8%;
+  width: 250px;
+  left: 25%;
+}
+
+.a2 {
+  /* border: 2px solid red; */
+  top: 15%;
+  left: 5%;
+  position: absolute;
+}
+
+.a3 {
+  /* border: 2px solid red; */
+  top: 65%;
+  left: 5%;
+  position: absolute;
+}
+
+.a4 {
+  /* border: 2px solid red; */
+  position: absolute;
+  left: 70%;
+  top: 70%;
+}
+
+.req {
+  font-weight: 600;
+}
+
+.par {
+  color: #666;
+}
+
+.about-btn {
+  width: 290px;
+  height: 100%;
+  /* display: flex; */
+  position: relative;
+  color: white;
+  background-color: #5ab74c;
+  overflow: hidden;
+  z-index: 1;
+  /* background-color: #60a5fa; */
+}
+
+.about-btn::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: #60a5fa;
+  position: absolute;
+  color: white;
+  top: 0%;
+  left: 0;
+  z-index: -1;
+  border-radius: 5px;
+  /* transform: translateX(-100%); */
+  transition: 0.5s all ease;
+}
+
+.about-btn:hover::before {
+  height: 0%;
+  color: white;
+}
+
+
+.testimonial-main-contact{
+  /* border: 2px solid red; */
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+/* Responsive Styles */
+@media (max-width: 990px) {
+
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .service-box {
+    height: auto;
+  }
+
+  .who-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .who-text, .who-content-img {
+    width: 100%;
+  }
+
+  .who-content-img {
+    margin-top: 20px;
+    height: 300px;
+  }
+
+  .testimonial-content {
+    width: 100%;
+    height: 100%;
+  }
+
+  .testimonial-text, .testimonial-content .p6 {
+    width: 100%;
+  }
+
+  .testimonial-content .p5 {
+    display: none;
+  }
+
+  .testimonial-review {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .testimonial-review-imgs {
+    width: 50%;
+    margin-left: -100px;
+    margin-bottom: 50px;
+  }
+  
+  .a1{
+    margin-left: -100px;
+  }
+
+  .a4{
+    display: none;
+  }
+  
+  .review-text {
+    margin-top: 20px;
+    margin-left: -150px;
+  }
+
+  h2, .trusted {
+    font-size: 1.5em;
+  }
+
+  .priya {
+    font-size: 1.2rem;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .services-grid{
+    flex-direction: column;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+  .it-services {
+    padding: 20px 10px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .who-content {
+    padding: 10px;
+  }
+
+  .who-content-img {
+    height: 200px;
+  }
+
+  .testimonial-content {
+    padding: 10px;
+  }
+
+  .testimonial-review-imgs {
+    width: 70%;
+  }
+
+  h2, .trusted {
+    font-size: 1.2em;
+  }
+
+  .priya {
+    font-size: 1rem;
+  }
+
+  .review-text p.we {
+    font-size: 0.8em;
+  }
+}
