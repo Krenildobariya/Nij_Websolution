@@ -11,7 +11,7 @@ const Footer = () => {
           <p className="par">
             Partner with our experts to turn your ideas into success. Let’s get
             started today!
-          </p>
+          </p>npm run development
         </div>
         <div className="contact-form">
           <input
