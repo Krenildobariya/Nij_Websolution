@@ -217,7 +217,7 @@ header {
     position: fixed;
     top: 0;
     right: 0;
-    width: 30%;
+    width: 60%;
     height: 100vh;
     background-color: #fff;
     flex-direction: column;
@@ -296,7 +296,7 @@ header {
 
 @media (max-width: 480px) {
   .nav-links {
-    width: 40%;
+    width: 90%;
   }
 
   .nav-links a,
